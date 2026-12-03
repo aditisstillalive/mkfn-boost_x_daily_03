@@ -56,6 +56,13 @@ other thread posts, e.g. https://x.com/makefunai/status/2128393145671151907 (rac
 
 ---
 
+## Posted
+
+1. https://x.com/postduluaja/status/2128451772226404725 (FULL SEND)
+2. https://x.com/postduluaja/status/2128451838248911031 (Fly Pieter)
+3. https://x.com/postduluaja/status/2128451891348795557 (Kleo)
+4. https://x.com/postduluaja/status/2128452147666981092 (LinkedIn roast bounty)
+
 ## Checklist
 
 - [ ] Wait for the coordinator's go before posting (second review pending)
