@@ -14,11 +14,11 @@ that the quote card shows before you hit Post. Lengths are X-weighted and includ
 
 ## 1. FULL SEND (Daniel Vassallo): play code 0
 
-Quotes https://x.com/makefunai/status/2128392855664337310 · 269/280
+Quotes https://x.com/makefunai/status/2128392855664337310 · 259/280
 
-> game balap gratis, gak ada paywall, tapi dapet $8,500 dari sponsor. daniel vassallo vibe coding FULL SEND pake cursor + claude, katanya udah 35 ribu pemain. monetisasi game kecil ternyata gak harus iklan @makefunai makefun-chestnut-paddle-folder
+> game balap gratis, gak ada paywall. daniel vassallo vibe coding FULL SEND pake cursor + claude, katanya udah 35 ribu pemain & $8,500 revenue sponsorship. duitnya dari sponsor, bukan dari pemain @makefunai makefun-chestnut-paddle-folder
 
-[click to quote](https://x.com/intent/post?text=game%20balap%20gratis%2C%20gak%20ada%20paywall%2C%20tapi%20dapet%20%248%2C500%20dari%20sponsor.%20daniel%20vassallo%20vibe%20coding%20FULL%20SEND%20pake%20cursor%20%2B%20claude%2C%20katanya%20udah%2035%20ribu%20pemain.%20monetisasi%20game%20kecil%20ternyata%20gak%20harus%20iklan%20%40makefunai%20makefun-chestnut-paddle-folder&url=https%3A%2F%2Fx.com%2Fmakefunai%2Fstatus%2F2128392855664337310)
+[click to quote](https://x.com/intent/post?text=game%20balap%20gratis%2C%20gak%20ada%20paywall.%20daniel%20vassallo%20vibe%20coding%20FULL%20SEND%20pake%20cursor%20%2B%20claude%2C%20katanya%20udah%2035%20ribu%20pemain%20%26%20%248%2C500%20revenue%20sponsorship.%20duitnya%20dari%20sponsor%2C%20bukan%20dari%20pemain%20%40makefunai%20makefun-chestnut-paddle-folder&url=https%3A%2F%2Fx.com%2Fmakefunai%2Fstatus%2F2128392855664337310)
 
 Source facts: free browser racing game, vibe coded with Cursor and Claude, "he says" 35,000 players and $8,500 in sponsorship revenue.
 
@@ -57,6 +57,8 @@ other thread posts, e.g. https://x.com/makefunai/status/2128393145671151907 (rac
 ---
 
 ## Checklist
+
+- [ ] Wait for the coordinator's go before posting (second review pending)
 
 - [ ] Like posts 2128392855664337310, 2128330735107137993, 2128283798706217384, 2128284321392034110 from @postduluaja
 - [ ] Post the 4 quotes (check the quote card shows on each)
